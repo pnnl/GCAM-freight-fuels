@@ -16,6 +16,7 @@ elect_td_ind,elect_td_ind,elect_td_ind,non-energy,0.75,0.75,0.7,0.44
 elect_td_trn,elect_td_trn,elect_td_trn,non-energy,3.03,3.03,2.81,1.79
 gas pipeline,gas pipeline,gas pipeline,non-energy,0,0,0,0
 wholesale gas,wholesale gas,wholesale gas,non-energy,0,0,0,0
+LNG,LNG,LNG,non-energy,0.27,0.27,0.27,0.27
 delivered gas,delivered gas,delivered gas,non-energy,1.25,1.25,1.25,1.25
 refined liquids enduse,refined liquids enduse,refined liquids enduse,non-energy,1.1,1.1,1.1,1.1
 delivered aviation fuels,delivered aviation fuels,delivered aviation fuels,non-energy,1.1,1.1,1.1,1.1
