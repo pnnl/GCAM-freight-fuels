@@ -5,8 +5,8 @@
 # ----------
 supplysector,subsector,apply.to,from.year,to.year,to.value,interpolation.function
 gas processing,natural gas,share-weight,final-calibration-year,end-year,,linear
-gas processing,biomass gasification,share-weight,final-calibration-year,end-year,,linear
-gas processing,coal gasification,share-weight,final-calibration-year,end-year,,linear
+gas processing,biomass gasification,share-weight,final-calibration-year,2030,,linear
+gas processing,coal gasification,share-weight,final-calibration-year,2030,,linear
 nuclearFuelGenII,enrichedUranium,share-weight,final-calibration-year,end-year,,linear
 nuclearFuelGenIII,enrichedUranium,share-weight,final-calibration-year,end-year,,linear
 refining,oil refining,share-weight,final-calibration-year,end-year,,fixed
