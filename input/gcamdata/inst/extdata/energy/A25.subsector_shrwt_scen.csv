@@ -4,10 +4,19 @@
 # Column types: ccccci 
 # ----------
 scenario,supplysector,subsector,year.fillout,year,share.weight
-elec_NH3,H2 central production,coal,2020,,0
-elec_NH3,H2 central production,gas,2020,,0
-elec_NH3,H2 central production,biomass,2020,,0
-elec_NH3,H2 central production,nuclear,2020,,1
-elec_NH3,H2 central production,electricity,2020,,0
-elec_NH3,H2 central production,wind,2020,,1
-elec_NH3,H2 central production,solar,2020,,1
+elec_H2,H2 central production,coal,2020,,0
+elec_H2,H2 central production,gas,2020,,0
+elec_H2,H2 central production,biomass,2020,,0
+elec_H2,H2 central production,nuclear,2020,,1
+elec_H2,H2 central production,electricity,2020,,0
+elec_H2,H2 central production,wind,2020,,1
+elec_H2,H2 central production,solar,2020,,1
+elec_H2,H2 MHDV,onsite production,2020,,0
+NGCCS_H2,H2 central production,coal,2020,,0
+NGCCS_H2,H2 central production,gas,2020,,1
+NGCCS_H2,H2 central production,biomass,2020,,0
+NGCCS_H2,H2 central production,nuclear,2020,,0
+NGCCS_H2,H2 central production,electricity,2020,,0
+NGCCS_H2,H2 central production,wind,2020,,0
+NGCCS_H2,H2 central production,solar,2020,,0
+NGCCS_H2,H2 MHDV,onsite production,2020,,0

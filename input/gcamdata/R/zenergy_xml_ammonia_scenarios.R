@@ -14,14 +14,12 @@ module_energy_ammonia_scenarios <- function(command, ...) {
   if(command == driver.DECLARE_INPUTS) {
     return(c(FILE = "common/GCAM_region_names",
              FILE = "energy/A25.subsector_shrwt_scen",
+             FILE = "energy/A25.globaltech_shrwt_scen",
              FILE = "energy/A322.globaltech_shrwt_scen",
-             FILE = "energy/A322.subsector_interp_scen",
-             FILE = "energy/A54.globaltranTech_interp_scen",
-             FILE = "energy/A54.globaltranTech_shrwt_scen"))
+             FILE = "energy/A322.subsector_interp_scen"))
   } else if(command == driver.DECLARE_OUTPUTS) {
-    return(c(XML = "NH3_ship.xml",
-             XML = "NGCCS_NH3.xml",
-             XML = "elec_NH3.xml"))
+    return(c(XML = "NGCCS_H2.xml",
+             XML = "elec_H2.xml"))
   } else if(command == driver.MAKE) {
 
     all_data <- list(...)[[1]]
@@ -29,24 +27,31 @@ module_energy_ammonia_scenarios <- function(command, ...) {
     # Load required inputs
     GCAM_region_names <- get_data(all_data, "common/GCAM_region_names")
     A25.subsector_shrwt_scen <- get_data(all_data, "energy/A25.subsector_shrwt_scen")
+    A25.globaltech_shrwt_scen <- get_data(all_data, "energy/A25.globaltech_shrwt_scen")
     A322.globaltech_shrwt_scen <- get_data(all_data, "energy/A322.globaltech_shrwt_scen")
     A322.subsector_interp_scen <- get_data(all_data, "energy/A322.subsector_interp_scen")
-    A54.globaltranTech_interp_scen <- get_data(all_data, "energy/A54.globaltranTech_interp_scen")
-    A54.globaltranTech_shrwt_scen <- get_data(all_data, "energy/A54.globaltranTech_shrwt_scen")
 
     # ===================================================
 
-    # hydrogen (25) production technology mix is only specified in the scenarios with elec_nh3
+    # hydrogen production (25) subsector share-weights
     A25.subsector_shrwt_scen %>%
-      filter(!is.na(year.fillout),
-             scenario == "elec_NH3") %>%
-      write_to_all_regions(LEVEL2_DATA_NAMES[["SubsectorShrwtFllt"]], GCAM_region_names) ->
-      L225.SubsectorShrwtFllt_elec_NH3
+      filter(!is.na(year.fillout)) %>%
+      write_to_all_regions(c("scenario", LEVEL2_DATA_NAMES[["SubsectorShrwtFllt"]]), GCAM_region_names) ->
+      L225.SubsectorShrwtFllt
 
-    # ammonia at the technology level is only specified in scenarios with NGCCS NH3 (blue ammonia)
+    L225.SubsectorShrwtFllt_elec_H2 <- filter(L225.SubsectorShrwtFllt, scenario == "elec_H2")
+    L225.SubsectorShrwtFllt_NGCCS_H2 <- filter(L225.SubsectorShrwtFllt, scenario == "NGCCS_H2")
+
+    # hydrogen and ammonia at the technology level are only specified in scenarios with NGCCS (blue hydrogen/ammonia)
+    A25.globaltech_shrwt_scen %>%
+      filter(scenario == "NGCCS_H2") %>%
+      gather_years(value_col = "share.weight") ->
+      L225.globaltech_shrwt_NGCCS_H2
+
     A322.globaltech_shrwt_scen %>%
-      filter(scenario == "NGCCS_NH3") %>%
+      filter(scenario == "NGCCS_H2") %>%
       gather_years(value_col = "share.weight") %>%
+      bind_rows(L225.globaltech_shrwt_NGCCS_H2) %>%
       complete(nesting(scenario, supplysector, subsector, technology), year = MODEL_YEARS[MODEL_YEARS >= min(year)]) %>%
       arrange(scenario, supplysector, subsector, technology, year) %>%
       group_by(scenario, supplysector, subsector, technology) %>%
@@ -55,69 +60,45 @@ module_energy_ammonia_scenarios <- function(command, ...) {
       filter(year %in% c(MODEL_YEARS)) %>%
       rename(sector.name = supplysector, subsector.name = subsector) %>%
       select(LEVEL2_DATA_NAMES[["GlobalTechShrwt"]]) ->
-      L2322.GlobalTechShrwt_NGCCS_NH3
+      L2322.GlobalTechShrwt_NGCCS_H2
 
-    # Subsector interpolation applies to both the NGCCS_NH3 and elec_NH3 scenarios
+    # Subsector interpolation applies to both the NGCCS_H2 and elec_H2 scenarios
     A322.subsector_interp_scen %>%
-      filter(scenario == "NGCCS_NH3") %>%
+      filter(scenario == "NGCCS_H2") %>%
       write_to_all_regions(LEVEL2_DATA_NAMES[["SubsectorInterpFrom"]],
                            GCAM_region_names) ->
-      L2322.SubsectorInterpFrom_NGCCS_NH3
+      L2322.SubsectorInterpFrom_NGCCS_H2
 
     A322.subsector_interp_scen %>%
-      filter(scenario == "elec_NH3") %>%
+      filter(scenario == "elec_H2") %>%
       write_to_all_regions(LEVEL2_DATA_NAMES[["SubsectorInterpFrom"]],
                            GCAM_region_names) ->
-      L2322.SubsectorInterpFrom_elec_NH3
+      L2322.SubsectorInterpFrom_elec_H2
 
-    # Global trantech shareweights and interpolation rules apply only to the NH3_ship scenario
-    A54.globaltranTech_interp_scen %>%
-      filter(scenario == "NH3_ship") %>%
-      set_years() %>%
-      rename(sector.name = supplysector, subsector.name = tranSubsector) %>%
-      select(LEVEL2_DATA_NAMES[["GlobalTranTechInterp"]]) ->
-      L254.GlobalTranTechInterp_NH3_ship
-
-    A54.globaltranTech_shrwt_scen %>%
-      filter(scenario == "NH3_ship") %>%
-      gather_years %>%
-      complete(nesting(scenario, supplysector, tranSubsector, tranTechnology), year = MODEL_YEARS[MODEL_YEARS >= min(year)]) %>%
-      group_by(scenario, supplysector, tranSubsector, tranTechnology) %>%
-      mutate(share.weight = approx_fun(year, value, rule = 2),
-             share.weight = round(share.weight, energy.DIGITS_SHRWT)) %>%
-      ungroup() %>%
-      filter(year %in% MODEL_YEARS) %>%
-      rename(sector.name = supplysector, subsector.name = tranSubsector) %>%
-      select(LEVEL2_DATA_NAMES[["GlobalTranTechShrwt"]]) ->
-      L254.GlobalTranTechShrwt_NH3_ship
+    # =======================================================
 
     # Produce outputs
-    create_xml("NH3_ship.xml") %>%
-      add_xml_data(L254.GlobalTranTechInterp_NH3_ship, "GlobalTranTechInterp") %>%
-      add_xml_data(L254.GlobalTranTechShrwt_NH3_ship, "GlobalTranTechShrwt") %>%
-      add_precursors("energy/A54.globaltranTech_interp_scen",
-                     "energy/A54.globaltranTech_shrwt_scen") ->
-      NH3_ship.xml
-
-    create_xml("NGCCS_NH3.xml") %>%
-      add_xml_data(L2322.GlobalTechShrwt_NGCCS_NH3, "GlobalTechShrwt") %>%
-      add_xml_data(L2322.SubsectorInterpFrom_NGCCS_NH3, "SubsectorInterpFrom") %>%
+    create_xml("NGCCS_H2.xml") %>%
+      add_xml_data(L225.SubsectorShrwtFllt_NGCCS_H2, "SubsectorShrwtFllt") %>%
+      add_xml_data(L2322.GlobalTechShrwt_NGCCS_H2, "GlobalTechShrwt") %>%
+      add_xml_data(L2322.SubsectorInterpFrom_NGCCS_H2, "SubsectorInterpFrom") %>%
       add_precursors("common/GCAM_region_names",
+                     "energy/A25.subsector_shrwt_scen",
+                     "energy/A25.globaltech_shrwt_scen",
                      "energy/A322.globaltech_shrwt_scen",
                      "energy/A322.subsector_interp_scen") ->
-      NGCCS_NH3.xml
+      NGCCS_H2.xml
 
-    create_xml("elec_NH3.xml") %>%
-      add_xml_data(L225.SubsectorShrwtFllt_elec_NH3, "SubsectorShrwtFllt") %>%
-      add_xml_data(L2322.SubsectorInterpFrom_elec_NH3, "SubsectorInterpFrom") %>%
+    create_xml("elec_H2.xml") %>%
+      add_xml_data(L225.SubsectorShrwtFllt_elec_H2, "SubsectorShrwtFllt") %>%
+      add_xml_data(L2322.SubsectorInterpFrom_elec_H2, "SubsectorInterpFrom") %>%
       add_precursors("common/GCAM_region_names",
                      "energy/A25.subsector_shrwt_scen",
                      "energy/A322.subsector_interp_scen") ->
-      elec_NH3.xml
+      elec_H2.xml
 
-    return_data(NH3_ship.xml,
-                NGCCS_NH3.xml,
-                elec_NH3.xml)
+    return_data(NGCCS_H2.xml,
+                elec_H2.xml)
   } else {
     stop("Unknown command")
   }

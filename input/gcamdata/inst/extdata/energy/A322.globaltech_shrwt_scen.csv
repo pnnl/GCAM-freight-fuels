@@ -4,5 +4,5 @@
 # Column types: ccccnnn
 # ----------
 scenario,supplysector,subsector,technology,2025,2050,2100
-NGCCS_NH3,ammonia,gas,gas,0,0,0
-NGCCS_NH3,ammonia,gas,gas CCS,1,1,1
+NGCCS_H2,ammonia,gas,gas,0,0,0
+NGCCS_H2,ammonia,gas,gas CCS,1,1,1
