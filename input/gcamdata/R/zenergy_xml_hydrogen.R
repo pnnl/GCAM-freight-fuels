@@ -29,12 +29,11 @@ module_energy_hydrogen_xml <- function(command, ...) {
               "L225.GlobalTechProfitShutdown_h2",
               "L225.GlobalTechSCurve_h2",
               "L225.OutputEmissCoeff_h2",
-              "L225.StubTechCost_h2_high",
               "L225.StubTechCost_h2_brkt"))
   } else if(command == driver.DECLARE_OUTPUTS) {
     return(c(XML = "hydrogen.xml",
-             XML = "hydrogen_electrolysis_hitech.xml",
-             XML = "hydrogen_electrolysis_breakthru.xml"))
+             XML = "hydrogen_breakthru_renewable_cost.xml",
+             XML = "hydrogen_breakthru_electrolyzer_cost.xml"))
   } else if(command == driver.MAKE) {
 
     all_data <- list(...)[[1]]
@@ -57,8 +56,16 @@ module_energy_hydrogen_xml <- function(command, ...) {
     L225.GlobalTechSCurve_h2 <- get_data(all_data, "L225.GlobalTechSCurve_h2")
     L225.StubTechCost_h2 <- get_data(all_data, "L225.StubTechCost_h2")
     L225.OutputEmissCoeff_h2 <- get_data(all_data, "L225.OutputEmissCoeff_h2")
-    L225.StubTechCost_h2_high <- get_data(all_data, "L225.StubTechCost_h2_high")
     L225.StubTechCost_h2_brkt <- get_data(all_data, "L225.StubTechCost_h2_brkt")
+
+    # Separate the renewable-electric and electrolysis components of renewable hydrogen - breakthru
+    L225.StubTechCost_renewable_brkt <- filter(L225.StubTechCost_h2_brkt,
+                                               minicam.non.energy.input != "electrolyzer")
+
+    L225.StubTechCost_electrolysis_brkt <- filter(L225.StubTechCost_h2_brkt,
+                                                  minicam.non.energy.input == "electrolyzer")
+
+
     # ===================================================
 
     # Produce outputs
@@ -104,20 +111,20 @@ module_energy_hydrogen_xml <- function(command, ...) {
       hydrogen.xml
 
     #add-on with high-technology (i.e. low-cost) renewable electrolysis
-    create_xml("hydrogen_electrolysis_hitech.xml") %>%
-      add_xml_data(L225.StubTechCost_h2_high, "StubTechCost") %>%
-      add_precursors("L225.StubTechCost_h2_high") ->
-      hydrogen_electrolysis_hitech.xml
+    create_xml("hydrogen_breakthru_renewable_cost.xml") %>%
+      add_xml_data(L225.StubTechCost_renewable_brkt, "StubTechCost") %>%
+      add_precursors("L225.StubTechCost_h2_brkt") ->
+      hydrogen_breakthru_renewable_cost.xml
 
     #HFTO program goals met for renewable electrolysis
-    create_xml("hydrogen_electrolysis_breakthru.xml") %>%
-      add_xml_data(L225.StubTechCost_h2_brkt, "StubTechCost") %>%
+    create_xml("hydrogen_breakthru_electrolyzer_cost.xml") %>%
+      add_xml_data(L225.StubTechCost_electrolysis_brkt, "StubTechCost") %>%
       add_precursors("L225.StubTechCost_h2_brkt") ->
-      hydrogen_electrolysis_breakthru.xml
+      hydrogen_breakthru_electrolyzer_cost.xml
 
     return_data(hydrogen.xml,
-                hydrogen_electrolysis_hitech.xml,
-                hydrogen_electrolysis_breakthru.xml)
+                hydrogen_breakthru_renewable_cost.xml,
+                hydrogen_breakthru_electrolyzer_cost.xml)
   } else {
     stop("Unknown command")
   }
