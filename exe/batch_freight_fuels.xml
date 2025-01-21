@@ -1,62 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <BatchRunner xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="batch_runner.xsd">
-	<ComponentSet name="scenarios">
-		<FileSet name="base">
+	<ComponentSet name="hydrogen_tech">
+		<FileSet name="h1">
 		</FileSet>
-		<FileSet name="elH2hi">
+		<FileSet name="h2">
 			<Value name="elec_H2">../input/gcamdata/xml/elec_H2.xml</Value>		
 		</FileSet>
-		<FileSet name="elH2lo">
+		<FileSet name="h3">
 			<Value name="elec_H2">../input/gcamdata/xml/elec_H2.xml</Value>		
-			<Value name="electrolysis_breakthru">../input/gcamdata/xml/hydrogen_electrolysis_breakthru.xml</Value>		
+			<Value name="electrolysis_breakthru">../input/gcamdata/xml/hydrogen_breakthru_electrolyzer_cost.xml</Value>		
 		</FileSet>
-		<FileSet name="blH2">
+		<FileSet name="h4">
 			<Value name="NGCCS_H2">../input/gcamdata/xml/NGCCS_H2.xml</Value>		
 		</FileSet>		
-		<FileSet name="base_NZ2050">
-			<Value name = "co2_constraint">../input/policy/USAreg_netZero_CO2_constraint.xml</Value>
-			<Value name = "beccs_constraint">../input/policy/BECCS_ceiling_10_USAreg.xml</Value>		
-			<Value name = "beccs_constraint">../input/policy/BECCS_link_USAreg.xml</Value>		
-			<Value name = "beccs_constraint">../input/policy/BECCS_mkt.xml</Value>
-			<Value name = "dac">../input/gcamdata/xml/dac_ssp2.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_no_us.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_10_USAreg.xml</Value>		
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_mkt_USAreg.xml</Value>
+	</ComponentSet>
+	<ComponentSet name="renewable_electric">
+		<FileSet name="r1">
 		</FileSet>
-		<FileSet name="elH2hi_NZ2050">
-			<Value name="elec_H2">../input/gcamdata/xml/elec_H2.xml</Value>		
-			<Value name = "co2_constraint">../input/policy/USAreg_netZero_CO2_constraint.xml</Value>
-			<Value name = "beccs_constraint">../input/policy/BECCS_ceiling_10_USAreg.xml</Value>		
-			<Value name = "beccs_constraint">../input/policy/BECCS_link_USAreg.xml</Value>		
-			<Value name = "beccs_constraint">../input/policy/BECCS_mkt.xml</Value>
-			<Value name = "dac">../input/gcamdata/xml/dac_ssp2.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_no_us.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_10_USAreg.xml</Value>		
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_mkt_USAreg.xml</Value>
+		<FileSet name="r2">
+			<Value name = "elec_h2">../input/gcamdata/xml/hydrogen_breakthru_renewable_cost.xml</Value>
+			<Value name = "wind">../input/gcamdata/xml/wind_adv.xml</Value>
+			<Value name = "solar">../input/gcamdata/xml/solar_adv.xml</Value>
 		</FileSet>
-		<FileSet name="elH2lo_NZ2050">
-			<Value name="elec_H2">../input/gcamdata/xml/elec_H2.xml</Value>		
-			<Value name="electrolysis_breakthru">../input/gcamdata/xml/hydrogen_electrolysis_breakthru.xml</Value>		
-			<Value name = "co2_constraint">../input/policy/USAreg_netZero_CO2_constraint.xml</Value>
-			<Value name = "beccs_constraint">../input/policy/BECCS_ceiling_10_USAreg.xml</Value>		
-			<Value name = "beccs_constraint">../input/policy/BECCS_link_USAreg.xml</Value>		
-			<Value name = "beccs_constraint">../input/policy/BECCS_mkt.xml</Value>
-			<Value name = "dac">../input/gcamdata/xml/dac_ssp2.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_no_us.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_10_USAreg.xml</Value>		
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_mkt_USAreg.xml</Value>
+		<FileSet name="r3">
+			<Value name = "wind">../input/gcamdata/xml/wind_low.xml</Value>
+			<Value name = "solar">../input/gcamdata/xml/solar_low.xml</Value>
 		</FileSet>
-		<FileSet name="blH2_NZ2050">
-			<Value name="NGCCS_H2">../input/gcamdata/xml/NGCCS_H2.xml</Value>		
-			<Value name = "co2_constraint">../input/policy/USAreg_netZero_CO2_constraint.xml</Value>
+	</ComponentSet>
+	<ComponentSet name="nuclear_electric">
+		<FileSet name="n1">
+		</FileSet>
+		<FileSet name="n2">
+			<Value name = "nuc_low">../input/gcamdata/xml/nuclear_adv.xml</Value>
+		</FileSet>
+	</ComponentSet>
+	<ComponentSet name="ccs">
+		<FileSet name="c1">
+		</FileSet>
+		<FileSet name="c2">
+			<Value name = "ccs_low">../input/gcamdata/xml/ccs_supply_lowest.xml</Value>
+		</FileSet>
+	</ComponentSet>
+	<ComponentSet name="co2_policy">
+		<FileSet name="p1">
+			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
+		</FileSet>
+		<FileSet name="p2">
+			<Value name = "co2_50pct">../input/policy/USAreg_50pct_CO2_constraint.xml</Value>
+		</FileSet>
+		<FileSet name="p3">
+			<Value name = "co2_nz">../input/policy/USAreg_netZero_CO2_constraint.xml</Value>
 			<Value name = "beccs_constraint">../input/policy/BECCS_ceiling_10_USAreg.xml</Value>		
 			<Value name = "beccs_constraint">../input/policy/BECCS_link_USAreg.xml</Value>		
 			<Value name = "beccs_constraint">../input/policy/BECCS_mkt.xml</Value>
 			<Value name = "dac">../input/gcamdata/xml/dac_ssp2.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_no_us.xml</Value>
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_10_USAreg.xml</Value>		
-			<Value name = "dac_constraint">../input/policy/DAC_ceiling_mkt_USAreg.xml</Value>
-		</FileSet>		
+		</FileSet>
 	</ComponentSet>
 	
 </BatchRunner>
