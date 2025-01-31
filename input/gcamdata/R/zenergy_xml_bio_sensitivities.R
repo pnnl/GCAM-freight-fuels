@@ -54,7 +54,7 @@ module_energy_xml_bio_sensitivities <- function(command, ...) {
 
     # CCS constraint
     # assign the constraint, in Mt CO2/yr
-    DECARB_CCS_constraint_MTCO2 <- 500
+    DECARB_CCS_constraint_MTCO2 <- 250
     DECARB_CCS_constraint_name <- "CCS-ceiling"
     #does this need to be converted to MTC?
 
@@ -117,7 +117,8 @@ module_energy_xml_bio_sensitivities <- function(command, ...) {
     create_xml("DECARB_RE_constraint.xml") %>%
       add_xml_data(DECARB_RE_PortfolioStdConstraint, "PortfolioStdConstraint") %>%
       add_xml_data(DECARB_RE_InputTax, "StubTechInputTax") %>%
-      add_precursors("L2233.StubTech_elecPassthru") ->
+      add_precursors("L2233.StubTech_elecPassthru",
+                     "L225.StubTech_h2") ->
       DECARB_RE_constraint.xml
 
     return_data(DECARB_bio_constraint.xml,
