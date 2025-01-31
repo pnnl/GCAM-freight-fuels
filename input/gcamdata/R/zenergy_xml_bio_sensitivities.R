@@ -32,7 +32,7 @@ module_energy_xml_bio_sensitivities <- function(command, ...) {
 
     # biomass constraint
     # assign the constraint, in Mt of biomass
-    DECARB_bio_constraint_Mt <- 500
+    DECARB_bio_constraint_Mt <- 286
     DECARB_bio_constraint_EJ <- DECARB_bio_constraint_Mt * aglu.BIO_ENERGY_CONTENT_GJT / CONV_T_KG
     DECARB_bio_constraint_name <- "bio-ceiling"
     DECARB_policy_years <- seq(2025, 2050, 5)
