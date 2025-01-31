@@ -25,13 +25,14 @@
 		<FileSet name="r3">
 			<Value name = "wind">../input/gcamdata/xml/wind_low.xml</Value>
 			<Value name = "solar">../input/gcamdata/xml/solar_low.xml</Value>
+			<Value name = "constraint">../input/gcamdata/xml/DECARB_RE_constraint.xml</Value>
 		</FileSet>
 	</ComponentSet>
-	<ComponentSet name="nuclear_electric">
-		<FileSet name="n1">
+	<ComponentSet name="biomass">
+		<FileSet name="b1">
 		</FileSet>
-		<FileSet name="n2">
-			<Value name = "nuc_low">../input/gcamdata/xml/nuclear_adv.xml</Value>
+		<FileSet name="b2">
+			<Value name = "bio_constraint">../input/gcamdata/xml/DECARB_bio_constraint.xml</Value>
 		</FileSet>
 	</ComponentSet>
 	<ComponentSet name="ccs">
@@ -39,6 +40,7 @@
 		</FileSet>
 		<FileSet name="c2">
 			<Value name = "ccs_low">../input/gcamdata/xml/ccs_supply_lowest.xml</Value>
+			<Value name = "ccs_constraint">../input/gcamdata/xml/DECARB_CCS_constraint.xml</Value>
 		</FileSet>
 	</ComponentSet>
 	<ComponentSet name="co2_policy">
