@@ -2765,21 +2765,21 @@ India,Passenger,Bus,All,Liquids,Liquids,load factor,pers/veh,23.7439,23.7439,23.
 India,Passenger,Bus,All,NG,Natural Gas,load factor,pers/veh,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439
 Southeast Asia,Passenger,Bus,All,Liquids,Liquids,load factor,pers/veh,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439
 Southeast Asia,Passenger,Bus,All,NG,Natural Gas,load factor,pers/veh,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439,23.7439
-Africa,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Australia_NZ,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Canada,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-China,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Eastern Europe,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Former Soviet Union,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-India,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Japan,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Korea,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Latin America,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Middle East,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Southeast Asia,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-USA,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Western Europe,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
-Brazil,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12,25.12
+Africa,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Australia_NZ,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Canada,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+China,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Eastern Europe,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Former Soviet Union,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+India,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Japan,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Korea,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Latin America,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Middle East,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Southeast Asia,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+USA,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Western Europe,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
+Brazil,Freight,Ship International,All,LNG,LNG,CAPEX and non-fuel OPEX,2005$/vkt,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40
 Africa,Freight,Ship International,All,LNG,LNG,energy,PJ/yr,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 Australia_NZ,Freight,Ship International,All,LNG,LNG,energy,PJ/yr,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 Canada,Freight,Ship International,All,LNG,LNG,energy,PJ/yr,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
