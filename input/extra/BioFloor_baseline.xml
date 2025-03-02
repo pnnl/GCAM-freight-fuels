@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scenario>
+   <world>
+      <region name="USA">
+         <policy-portfolio-standard name="FT-Floor">
+            <policyType>subsidy</policyType>
+            <market>USA</market>
+            <min-price year="2020" fillout="1">-100</min-price>
+            <constraint year="2025">0.25</constraint>
+            <constraint year="2030">0.5</constraint>
+            <constraint year="2035">0.5</constraint>
+            <constraint year="2040">0.5</constraint>
+            <constraint year="2045">0.5</constraint>
+            <constraint year="2050">0.5</constraint>
+         </policy-portfolio-standard>
+         <policy-portfolio-standard name="FT-CCS-Floor">
+            <policyType>subsidy</policyType>
+            <market>USA</market>
+            <min-price year="2020" fillout="1">-100</min-price>
+            <constraint year="2025">0.25</constraint>
+            <constraint year="2030">0.5</constraint>
+            <constraint year="2035">0.5</constraint>
+            <constraint year="2040">0.5</constraint>
+            <constraint year="2045">0.5</constraint>
+            <constraint year="2050">0.5</constraint>
+         </policy-portfolio-standard>
+         <policy-portfolio-standard name="RenewableDiesel-Floor">
+            <policyType>subsidy</policyType>
+            <market>USA</market>
+            <min-price year="2020" fillout="1">-100</min-price>
+            <constraint year="2025">0.125</constraint>
+            <constraint year="2030">0.25</constraint>
+            <constraint year="2035">0.25</constraint>
+            <constraint year="2040">0.25</constraint>
+            <constraint year="2045">0.25</constraint>
+            <constraint year="2050">0.25</constraint>
+         </policy-portfolio-standard>
+         <supplysector name="diesel">
+            <subsector name="biomass liquids">
+               <stub-technology name="FT biofuels">
+                   <period year="2025">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-Floor"/>
+                   </period>
+                   <period year="2030">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-Floor"/>
+                   </period>
+                   <period year="2035">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-Floor"/>
+                   </period>
+                   <period year="2040">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-Floor"/>
+                   </period>
+                   <period year="2045">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-Floor"/>
+                   </period>
+                   <period year="2050">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-Floor"/>
+                   </period>
+               </stub-technology>
+               <stub-technology name="FT biofuels CCS level 1">
+                   <period year="2025">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2030">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2035">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2040">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2045">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2050">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+               </stub-technology>
+               <stub-technology name="FT biofuels CCS level 2">
+                   <period year="2025">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2030">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2035">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2040">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2045">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+                   <period year="2050">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="FT-CCS-Floor"/>
+                   </period>
+               </stub-technology>
+               <stub-technology name="renewable diesel">
+                   <period year="2025">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="RenewableDiesel-Floor"/>
+                   </period>
+                   <period year="2030">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="RenewableDiesel-Floor"/>
+                   </period>
+                   <period year="2035">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="RenewableDiesel-Floor"/>
+                   </period>
+                   <period year="2040">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="RenewableDiesel-Floor"/>
+                   </period>
+                   <period year="2045">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="RenewableDiesel-Floor"/>
+                   </period>
+                   <period year="2050">
+                       <lifetime>5</lifetime>
+                       <input-subsidy name="RenewableDiesel-Floor"/>
+                   </period>
+               </stub-technology>
+           </subsector>
+         </supplysector>
+      </region>
+   </world>
+</scenario>

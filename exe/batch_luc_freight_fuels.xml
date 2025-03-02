@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BatchRunner xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="batch_runner.xsd">
+	<ComponentSet name="biofuel_scenarios">
+		<FileSet name="biofuel_base">
+			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
+			<Value name = "biofloor_baseline">../input/extra/BioFloor_baseline.xml</Value>
+		</FileSet>
+		<FileSet name="biofuel_FT">
+			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
+			<Value name = "biofloor_FT">../input/extra/BioFloor_FT.xml</Value>
+		</FileSet>
+		<FileSet name="biofuel_FTCCS">
+			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
+			<Value name = "biofloor_FT">../input/extra/BioFloor_FTCCS.xml</Value>
+		</FileSet>
+		<FileSet name="biofuel_RD">
+			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
+			<Value name = "biofloor_FT">../input/extra/BioFloor_RD.xml</Value>
+		</FileSet>
+	</ComponentSet>
+		<ComponentSet name="co2_policy">
+		<FileSet name="_p1">
+			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
+		</FileSet>
+		<FileSet name="_p2">
+			<Value name = "co2_50pct">../input/policy/USAreg_50pct_CO2_constraint.xml</Value>
+		</FileSet>
+		<FileSet name="_p3">
+			<Value name = "co2_nz">../input/policy/USAreg_netZero_CO2_constraint.xml</Value>
+			<Value name = "beccs_constraint">../input/policy/BECCS_ceiling_10_USAreg.xml</Value>		
+			<Value name = "beccs_constraint">../input/policy/BECCS_link_USAreg.xml</Value>		
+			<Value name = "beccs_constraint">../input/policy/BECCS_mkt.xml</Value>
+			<Value name = "dac">../input/gcamdata/xml/dac_ssp2.xml</Value>
+		</FileSet>
+	</ComponentSet>
+
+</BatchRunner>
+
+
