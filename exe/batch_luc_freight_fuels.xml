@@ -2,19 +2,15 @@
 <BatchRunner xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="batch_runner.xsd">
 	<ComponentSet name="biofuel_scenarios">
 		<FileSet name="biofuel_base">
-			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
 			<Value name = "biofloor_baseline">../input/extra/BioFloor_baseline.xml</Value>
 		</FileSet>
 		<FileSet name="biofuel_FT">
-			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
 			<Value name = "biofloor_FT">../input/extra/BioFloor_FT.xml</Value>
 		</FileSet>
 		<FileSet name="biofuel_FTCCS">
-			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
 			<Value name = "biofloor_FT">../input/extra/BioFloor_FTCCS.xml</Value>
 		</FileSet>
 		<FileSet name="biofuel_RD">
-			<Value name = "co2_nonzero">../input/policy/carbon_tax_nominal.xml</Value>
 			<Value name = "biofloor_FT">../input/extra/BioFloor_RD.xml</Value>
 		</FileSet>
 	</ComponentSet>
