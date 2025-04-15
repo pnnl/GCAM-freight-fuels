@@ -6,3 +6,6 @@
 scenario,supplysector,subsector,technology,2025,2050,2100
 NGCCS_H2,H2 central production,gas,natural gas steam reforming,0,0,0
 NGCCS_H2,H2 central production,gas,gas ATR CCS,1,1,1
+NG_H2,H2 central production,gas,natural gas steam reforming,1,1,1
+NG_H2,H2 central production,gas,gas ATR CCS,0,0,0
+NG_H2,H2 MHDV,onsite production,electrolysis,0,0,0

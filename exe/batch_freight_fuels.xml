@@ -2,6 +2,7 @@
 <BatchRunner xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="batch_runner.xsd">
 	<ComponentSet name="hydrogen_tech">
 		<FileSet name="h1">
+			<Value name="NG_H2">../input/gcamdata/xml/NG_H2.xml</Value>		
 		</FileSet>
 		<FileSet name="h2">
 			<Value name="elec_H2">../input/gcamdata/xml/elec_H2.xml</Value>		

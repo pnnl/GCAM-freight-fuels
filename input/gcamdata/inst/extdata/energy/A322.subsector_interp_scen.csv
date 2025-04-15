@@ -12,3 +12,7 @@ elec_H2,ammonia,coal,share-weight,2025,0,2100,,fixed
 elec_H2,ammonia,gas,share-weight,2025,0,2100,,fixed
 elec_H2,ammonia,refined liquids,share-weight,2025,0,2100,,fixed
 elec_H2,ammonia,hydrogen,share-weight,2025,1,2100,,fixed
+NG_H2,ammonia,coal,share-weight,2025,0,2100,,fixed
+NG_H2,ammonia,gas,share-weight,2020,1,2100,,fixed
+NG_H2,ammonia,refined liquids,share-weight,2025,0,2100,,fixed
+NG_H2,ammonia,hydrogen,share-weight,2025,0,2100,,fixed
