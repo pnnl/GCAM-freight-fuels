@@ -182,3 +182,5 @@ process heat paper,refined liquids,refined liquids cogen,paper,refined liquids
 process heat paper,heat,heat,paper,heat
 process heat paper,coal,coal,paper,coal
 process heat paper,coal,coal cogen,paper,coal
+trn_freight,Domestic Ship,methanol,trn_domestic ship,methanol
+trn_shipping_intl,International Ship,methanol,trn_intl_ship,methanol

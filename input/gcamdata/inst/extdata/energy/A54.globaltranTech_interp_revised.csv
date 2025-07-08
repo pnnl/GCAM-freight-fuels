@@ -65,3 +65,5 @@ trn_shipping_intl,International Ship,Hybrid Liquids,share-weight,final-calibrati
 trn_freight,Domestic Ship,Ammonia,share-weight,2025,2050,s-curve,CORE
 trn_shipping_intl,International Ship,Ammonia,share-weight,2025,2050,s-curve,CORE
 trn_shipping_intl,International Ship,LNG,share-weight,2025,2050,s-curve,CORE
+trn_shipping_intl,International Ship,methanol,share-weight,2025,2050,s-curve,CORE
+trn_freight,Domestic Ship,methanol,share-weight,2025,2050,s-curve,CORE

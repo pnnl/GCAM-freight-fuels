@@ -69,3 +69,5 @@ diesel,biomass liquids,FT biofuels CCS level 1,initial-future-year,30,,15,0.3,-0
 diesel,biomass liquids,FT biofuels CCS level 2,initial-future-year,30,,15,0.3,-0.1,10
 diesel,biomass liquids,renewable diesel,initial-future-year,30,,15,0.3,-0.5,5
 diesel,e-fuels,e-diesel,initial-future-year,30,,15,0.3,-0.5,5
+methanol,e-methanol,e-methanol,final-calibration-year,45,,25,0.2,-0.1,10
+methanol,bio-methanol,bio-methanol,final-calibration-year,45,,25,0.2,-0.1,10

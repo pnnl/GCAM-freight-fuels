@@ -15,3 +15,9 @@ refining,coal to liquids,share-weight,initial-future-year,end-year,,linear
 refining,gas to liquids,share-weight,initial-future-year,end-year,,linear
 aviation fuels,oil refining,share-weight,final-calibration-year,end-year,,fixed
 aviation fuels,biomass liquids,share-weight,final-calibration-year,2030,,linear
+methanol,e-methanol,share-weight,start-year,2020,,fixed
+methanol,e-methanol,share-weight,2020,2050,,linear
+methanol,e-methanol,share-weight,2050,end-year,,fixed
+methanol,bio-methanol,share-weight,start-year,2020,,fixed
+methanol,bio-methanol,share-weight,2020,2050,,linear
+methanol,bio-methanol,share-weight,2050,end-year,,fixed

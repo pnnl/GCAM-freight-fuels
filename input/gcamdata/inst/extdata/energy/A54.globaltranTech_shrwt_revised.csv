@@ -72,3 +72,5 @@ trn_shipping_intl,International Ship,Hybrid Liquids,0,0,0,0,1,1,1,1,1,CORE
 trn_freight,Domestic Ship,Ammonia,0,0,0,0,0.5,1,1,1,1,CORE
 trn_shipping_intl,International Ship,Ammonia,0,0,0,0,0.5,1,1,1,1,CORE
 trn_shipping_intl,International Ship,LNG,0,0,0,0,0.1,0.15,0.5,1,1,CORE
+trn_shipping_intl,International Ship,methanol,0,0,0,0,0,0,1,1,1,CORE
+trn_freight,Domestic Ship,methanol,0,0,0,0,0,0,1,1,1,CORE

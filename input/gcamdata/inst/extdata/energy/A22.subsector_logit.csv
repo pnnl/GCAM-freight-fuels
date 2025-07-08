@@ -19,3 +19,5 @@ aviation fuels,biomass liquids,-6,absolute-cost-logit
 diesel,oil refining,-6,absolute-cost-logit
 diesel,biomass liquids,-6,absolute-cost-logit
 diesel,e-fuels,-6,absolute-cost-logit
+methanol,e-methanol,-6,
+methanol,bio-methanol,-6,

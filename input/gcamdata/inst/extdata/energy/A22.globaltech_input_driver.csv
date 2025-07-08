@@ -19,7 +19,6 @@ refining,coal to liquids,coal to liquids CCS level 1,regional coal
 refining,coal to liquids,coal to liquids CCS level 2,regional coal
 refining,gas to liquids,gas to liquids,regional natural gas
 refining,oil refining,oil refining,regional oil
-refining,biomass liquids,BTL with hydrogen,H2 industrial
 refining,biomass liquids,BTL with hydrogen,regional biomass
 aviation fuels,biomass liquids,cellulosic ethanol,regional biomass
 aviation fuels,biomass liquids,cellulosic ethanol CCS level 1,regional biomass
@@ -36,3 +35,5 @@ diesel,biomass liquids,FT biofuels CCS level 2,regional biomass
 diesel,biomass liquids,renewable diesel,regional biomassOil
 diesel,e-fuels,e-diesel,elect_td_ind
 diesel,oil refining,oil refining,regional oil
+methanol,e-methanol,e-methanol,elect_td_ind
+methanol,bio-methanol,bio-methanol,regional biomass
