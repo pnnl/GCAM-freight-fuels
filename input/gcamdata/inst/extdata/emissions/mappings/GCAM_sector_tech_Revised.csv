@@ -1,7 +1,7 @@
 # File: GCAM_sector_tech_Revised.csv
-# Title: Mapping between GCAM agriculture technologies to EPA aggregate sectors, aggregte fuels, EDGAR aggregate sector, RCP aggregate sector, BCOC aggregate sectore, EPA MACC sector, and IIASA sector
+# Title: Mapping between GCAM agriculture technologies to EPA aggregate sectors, aggregte fuels, EDGAR aggregate sector, RCP aggregate sector, BCOC aggregate sectore, EPA MACC sector, and IIASA sector,,,,,,,,
 # Units: None
-# Comments: The fuel column should not be taken literally for all sectors. For agriculture, transportation, and others it is used simply for matching purposes and does not represent a fuel.
+# Comments: The fuel column should not be taken literally for all sectors. For agriculture, transportation, and others it is used simply for matching purposes and does not represent a fuel.,,,,,,,,,,,,
 # Source: internal
 # Column types: ccccccccccccccc
 # ----------
@@ -173,8 +173,8 @@ Freight,Truck_Heavy truck,gas,trn_freight_road,Heavy truck,NG,trn_road,gas,gas,t
 Freight,Truck_Heavy truck,refined liquids,trn_freight_road,Heavy truck,Liquids,trn_road,refined liquids,refined liquids,trn_road,tra,trn_road,refined liquids,,trn_oil
 Freight,Truck_Heavy truck,gas,trn_freight_road,Heavy truck,NG,trn_road,gas,gas,trn_road,tra,trn_road,gas,,trn_gas
 Freight,Truck_Heavy truck,refined liquids,trn_freight_road,Heavy truck,Liquids,trn_road,refined liquids,refined liquids,trn_road,tra,trn_road,refined liquids,,trn_oil
-Passenger,Air Domestic_All,refined liquids,trn_pass,Domestic Aviation,Liquids,trn_air,all,refined liquids,trn_domestic ship,tra,trn_air,refined liquids,,trn_air
-Passenger,Air International_All,refined liquids,trn_aviation_intl,International Aviation,Liquids,trn_air,all,refined liquids,trn_intl_air,tra,trn_air,refined liquids,,
+Passenger,Air Domestic_All,refined liquids,trn_pass,Domestic Aviation,Liquids,trn_air,all,refined liquids,trn_domestic air,tra,trn_air,refined liquids,,trn_air
+Passenger,Air International_All,refined liquids,trn_aviation_intl,International Aviation,Liquids,trn_air,all,refined liquids,trn_intl_air,tra,trn_air,refined liquids,,trn_air
 Passenger,Bus_All,gas,trn_pass_road,Bus,NG,trn_road,gas,gas,trn_road,tra,trn_road,gas,,trn_gas
 Passenger,Bus_All,refined liquids,trn_pass_road,Bus,Liquids,trn_road,refined liquids,refined liquids,trn_road,tra,trn_road,refined liquids,,trn_oil
 Passenger,Bus_All,gas,trn_pass_road_bus,Bus,NG,trn_road,gas,gas,trn_road,tra,trn_road,gas,,trn_gas
