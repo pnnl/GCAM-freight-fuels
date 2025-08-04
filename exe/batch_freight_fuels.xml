@@ -36,6 +36,13 @@
 			<Value name = "bio_constraint">../input/gcamdata/xml/DECARB_bio_constraint.xml</Value>
 		</FileSet>
 	</ComponentSet>
+    <ComponentSet name="nuclear">
+        <FileSet name="n1">
+        </FileSet>
+        <FileSet name="n2">
+            <Value name = "nuclear_adv">../input/gcamdata/xml/nuclear_adv.xml</Value>
+        </FileSet>
+    </ComponentSet>
 	<ComponentSet name="ccs">
 		<FileSet name="c1">
 		</FileSet>
