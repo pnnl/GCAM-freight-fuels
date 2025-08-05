@@ -79,7 +79,7 @@ module_energy_en_transformation_xml <- function(command, ...) {
       add_xml_data(L222.GlobalTechShrwt_en, "GlobalTechShrwt") %>%
       add_xml_data(L222.GlobalTechCapture_en, "GlobalTechCapture") %>%
       add_xml_data(L222.GlobalTechSCurve_en, "GlobalTechSCurve") %>%
-      add_xml_data(L222.GlobalTechProfitShutdown_en, "GlobalTechProfitShutdown") %>%
+      #add_xml_data(L222.GlobalTechProfitShutdown_en, "GlobalTechProfitShutdown") %>%
       add_xml_data(L222.GlobalTechKeyword_en, "PrimaryConsKeyword") %>%
       add_xml_data(L222.StubTechProd_gasproc, "StubTechProd") %>%
       add_xml_data(L222.StubTechProd_refining, "StubTechProd") %>%
